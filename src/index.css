@@ -1,1 +1,72 @@
 @import "tailwindcss";
+
+
+.animacion-escala:hover {
+    transform: scale(1.4); 
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+.animacion-escala-logo:hover {
+    transform: scale(1.2); 
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+@keyframes fade-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  100%{
+    transform: translate(0);
+  }
+}
+
+
+.dropdownmenuanimacion{
+    animation: fade-down 0.3s ease forwards;
+}
+
+@keyframes bajar {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animacion-bajar {
+    animation: bajar 0.8s ease-out forwards;
+}
+
+@keyframes aparecer {
+    0% {
+        scale: 0.8;
+    }
+    100% {
+        scale: 1;
+    }
+}
+
+.aparecer {
+    animation: aparecer linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+@keyframes aparecer-izq {
+    0% {
+        transform: translateX(-100px);
+    }
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+.aparecer-izq {
+    animation: aparecer-izq linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
